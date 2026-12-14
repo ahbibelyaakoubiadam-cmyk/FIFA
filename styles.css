@@ -233,3 +233,16 @@ footer {
 .carta-detalle .estadisticas {
     font-size: 20px;
 }
+
+
+
+.titulo-detalle {
+    text-align: center;
+    color: white;
+}
+
+.volver-galeria {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+}
