@@ -1,7 +1,6 @@
 .fila-cartas {
     display: flex;
     flex-direction: row;
-    flex-wrap: nowrap;
     gap: 4px;
     justify-content: center;
     align-items: flex-start;
@@ -51,7 +50,6 @@ h1 {
 
 h2 {
     font-size: 30px;
-    letter-spacing: 8px;
 }
 
 .cartas {
@@ -70,10 +68,6 @@ h2 {
     height: auto;
 }
 
-.fila img:hover {
-    transform: scale(1.05);
-}
-
 body {
     background-color: #222;
     font-family: Arial;
@@ -83,7 +77,6 @@ body {
     width: 220px;
     position: relative;
     overflow: hidden;
-    flex-shrink: 0;
 }
 
 .fondo {
@@ -106,7 +99,6 @@ body {
     top: 45%;
     left: 18%;
     font-size: 14px;
-    line-height: 1;
     color: white;
 }
 
